@@ -1,0 +1,62 @@
+# ==============================================================================
+# .gitignore — PymeSOC (Despliegue de un SOC y simulación de amenazas)
+# Proyecto Intermodular I · 1º ASIR · IES El Caminàs
+# ==============================================================================
+
+# --- Credenciales, secretos y variables de entorno (CRÍTICO DE SEGURIDAD) ---
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets/
+passwords.txt
+
+# --- Configuración local y entornos de prueba ---
+config.local.*
+config.dev.*
+*.sqlite3
+dump.sql
+backup/
+
+# --- Imágenes de máquinas virtuales y binarios pesados (NUNCA subir a Git) ---
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+*.img
+*.qcow2
+*.vbox-prev
+Snapshots/
+Logs/
+
+# --- Capturas de red, registros del SIEM y volcados temporales ---
+*.pcap
+*.pcapng
+*.log
+*.evtx
+*.dump
+*.tmp
+
+# --- Dependencias de scripts de automatización (Python / Bash) ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# --- Archivos del sistema operativo y editores ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
