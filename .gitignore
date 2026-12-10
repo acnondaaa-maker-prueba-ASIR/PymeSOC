@@ -16,6 +16,9 @@ id_ed25519
 credentials.json
 secrets/
 passwords.txt
+config*.xml
+wazuh-passwords.txt
+wazuh-install-files.tar
 
 # --- Configuración local y entornos de prueba ---
 config.local.*
