@@ -39,7 +39,7 @@ El alcance inicial se centra exclusivamente en los cinco pilares funcionales imp
 
 ## Gestión Ágil y Enlaces del Proyecto
 
-- **Tablero Kanban oficial (Trello):** [Acceder al tablero Kanban de PymeSOC](PEGAR_AQUI_TU_ENLACE_PUBLICO_DE_TRELLO)
+- **Tablero Kanban oficial (Trello):** [Acceder al tablero Kanban de PymeSOC](https://trello.com/invite/b/6b1b1f58d0794457c673c3dc/ATTIfdb87ae246243c35c114a36416ccc0c1E600C671/pymesoc-despliegue-soc-y-simulacion-de-amenazas)
 - **Flujo de trabajo configurado:** `Backlog` → `To Do` → `In Progress` → `Review` → `Done`
 - **Etiquetas:** `Must-have / MVP` (rojo) y `Nice-to-have` (azul)
 
